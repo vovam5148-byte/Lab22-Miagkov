@@ -4,18 +4,30 @@ class Program
 {
     static void Main()
     {
-        Dictionary<string, int> scores = new Dictionary<string, int>
+        Dictionary<string, int> visits = new Dictionary<string, int>
         {
-            { "Анна", 90 },
-            { "Иван", 75 },
-            { "Олег", 82 }
+            { "Анна", 3 },
+            { "Иван", 2 },
+            { "Олег", 5 }
         };
 
-        scores.Add("Мария", 95);
+        visits.Add("Мария", 4);
+        visits["Иван"] = 6;
 
-        Console.WriteLine($"Оценка Ивана: {scores["Иван"]}");
-        Console.WriteLine($"Количество записей: {scores.Count}");
+        Console.WriteLine($"Олег в словаре: {visits.ContainsKey("Олег")}");
+
+        foreach (KeyValuePair<string, int> pair in visits)
+        {
+            Console.WriteLine($"{pair.Key}: {pair.Value}");
+        }
+
+        Console.WriteLine($"Количество записей: {visits.Count}");
+
+        HashSet<string> uniqueNames = new HashSet<string>
+        {
+            "Анна", "Иван", "Анна", "Олег", "Мария", "Иван"
+        };
+
+        Console.WriteLine($"Уникальных имён: {uniqueNames.Count}");
     }
 }
-
-// Варинт 1
