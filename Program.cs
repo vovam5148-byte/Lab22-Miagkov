@@ -11,16 +11,15 @@ class Program
             { "Олег", 82 }
         };
 
-        scores.Add("Мария", 95);
+        string name = "Мария";
 
-        Console.WriteLine("После добавления Марии:");
-        Console.WriteLine($"Оценка Марии: {scores["Мария"]}");
-
-        scores["Иван"] = 88;
-
-        Console.WriteLine("После изменения оценки Ивана:");
-        Console.WriteLine($"Оценка Ивана: {scores["Иван"]}");
-
-        Console.WriteLine($"Количество записей: {scores.Count}");
+        if (scores.ContainsKey(name))
+        {
+            Console.WriteLine($"Оценка: {scores[name]}");
+        }
+        else
+        {
+            Console.WriteLine("Студент не найден");
+        }
     }
 }
