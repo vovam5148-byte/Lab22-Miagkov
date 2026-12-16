@@ -4,20 +4,21 @@ class Program
 {
     static void Main()
     {
-        HashSet<int> visitedRooms = new HashSet<int>();
+        HashSet<string> products = new HashSet<string>
+        {
+            "Хлеб",
+            "Молоко",
+            "Сыр",
+            "Яблоки"
+        };
 
-        visitedRooms.Add(101);
-        visitedRooms.Add(102);
-        visitedRooms.Add(103);
+        products.Remove("Молоко");
 
-        bool firstResult = visitedRooms.Add(102);
-        bool secondResult = visitedRooms.Add(104);
+        Console.WriteLine($"Количество товаров: {products.Count}");
 
-        Console.WriteLine($"Повторное добавление 102: {firstResult}");
-        Console.WriteLine($"Добавление 104: {secondResult}");
-        Console.WriteLine($"Количество комнат: {visitedRooms.Count}");
-
-        Console.WriteLine(visitedRooms.Contains(103));
-        Console.WriteLine(visitedRooms.Contains(999));
+        foreach (string product in products)
+        {
+            Console.WriteLine(product);
+        }
     }
 }
