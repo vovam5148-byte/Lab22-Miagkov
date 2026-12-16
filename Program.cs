@@ -11,8 +11,16 @@ class Program
             { "Олег", 82 }
         };
 
-        Console.WriteLine($"Оценка Анны: {scores["Анна"]}");
+        scores.Add("Мария", 95);
+
+        Console.WriteLine("После добавления Марии:");
+        Console.WriteLine($"Оценка Марии: {scores["Мария"]}");
+
+        scores["Иван"] = 88;
+
+        Console.WriteLine("После изменения оценки Ивана:");
         Console.WriteLine($"Оценка Ивана: {scores["Иван"]}");
+
         Console.WriteLine($"Количество записей: {scores.Count}");
     }
 }
