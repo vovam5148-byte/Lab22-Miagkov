@@ -8,18 +8,13 @@ class Program
         {
             { "Анна", 90 },
             { "Иван", 75 },
-            { "Олег", 82 }
+            { "Олег", 82 },
+            { "Мария", 95 }
         };
 
-        string name = "Мария";
-
-        if (scores.ContainsKey(name))
+        foreach (KeyValuePair<string, int> pair in scores)
         {
-            Console.WriteLine($"Оценка: {scores[name]}");
-        }
-        else
-        {
-            Console.WriteLine("Студент не найден");
+            Console.WriteLine($"{pair.Key}: {pair.Value}");
         }
     }
 }
