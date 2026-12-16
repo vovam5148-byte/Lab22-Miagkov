@@ -4,19 +4,18 @@ class Program
 {
     static void Main()
     {
-        List<int> numbers = new List<int>
+        Dictionary<string, int> scores = new Dictionary<string, int>
         {
-            5, 10, 5, 15, 10, 20, 5
+            { "Анна", 90 },
+            { "Иван", 75 },
+            { "Олег", 82 }
         };
 
-        HashSet<int> uniqueNumbers = new HashSet<int>(numbers);
+        scores.Add("Мария", 95);
 
-        Console.WriteLine($"Элементов в списке: {numbers.Count}");
-        Console.WriteLine($"Уникальных значений: {uniqueNumbers.Count}");
-
-        foreach (int number in uniqueNumbers)
-        {
-            Console.WriteLine(number);
-        }
+        Console.WriteLine($"Оценка Ивана: {scores["Иван"]}");
+        Console.WriteLine($"Количество записей: {scores.Count}");
     }
 }
+
+// Варинт 1
