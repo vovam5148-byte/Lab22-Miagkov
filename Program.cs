@@ -4,17 +4,16 @@ class Program
 {
     static void Main()
     {
-        Dictionary<string, int> scores = new Dictionary<string, int>
+        HashSet<int> numbers = new HashSet<int>
         {
-            { "Анна", 90 },
-            { "Иван", 75 },
-            { "Олег", 82 },
-            { "Мария", 95 }
+            101, 104, 107, 104, 110, 101
         };
 
-        foreach (KeyValuePair<string, int> pair in scores)
+        Console.WriteLine($"Количество уникальных чисел: {numbers.Count}");
+
+        foreach (int number in numbers)
         {
-            Console.WriteLine($"{pair.Key}: {pair.Value}");
+            Console.WriteLine(number);
         }
     }
 }
