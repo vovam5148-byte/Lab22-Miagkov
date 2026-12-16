@@ -4,21 +4,19 @@ class Program
 {
     static void Main()
     {
-        HashSet<string> products = new HashSet<string>
+        List<int> numbers = new List<int>
         {
-            "Хлеб",
-            "Молоко",
-            "Сыр",
-            "Яблоки"
+            5, 10, 5, 15, 10, 20, 5
         };
 
-        products.Remove("Молоко");
+        HashSet<int> uniqueNumbers = new HashSet<int>(numbers);
 
-        Console.WriteLine($"Количество товаров: {products.Count}");
+        Console.WriteLine($"Элементов в списке: {numbers.Count}");
+        Console.WriteLine($"Уникальных значений: {uniqueNumbers.Count}");
 
-        foreach (string product in products)
+        foreach (int number in uniqueNumbers)
         {
-            Console.WriteLine(product);
+            Console.WriteLine(number);
         }
     }
 }
